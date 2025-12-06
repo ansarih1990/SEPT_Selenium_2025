@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Bspark_Suite" parallel="tests">
+
+ <parameter name="URL" value="https://playground.bsparksoftwaretechnologies.com/"></parameter>
+
+  <test thread-count="5" name="Bspark_Chrome">
+  
+  <parameter name="Browser" value="Chrome"></parameter>
+    <classes>
+   	   <class name="day1a.RegistrationTest">
+   	   		<!--<methods >
+   	   			<include name="createNewUser"></include>
+   	   			<exclude name=""></exclude>
+   	  		 </methods>-->
+   	   </class>
+   	   
+      <class name="day1a.LoginTest"/>
+    </classes>
+  </test> 
+  
+  
+  <test thread-count="5" name="Bspark_Edge">
+  
+    <parameter name="Browser" value="Edge"></parameter>
+
+    <classes>
+   	   <class name="day1a.RegistrationTest">
+   	   		<!--<methods >
+   	   			<include name="createNewUser"></include>
+   	   			<exclude name=""></exclude>
+   	  		 </methods>-->
+   	   </class>
+   	   
+      <class name="day1a.LoginTest"/>
+    </classes>
+  </test>
+  
+</suite> <!-- Bspark_Suite -->

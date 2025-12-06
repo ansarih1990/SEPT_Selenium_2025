@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FB_Suite">
+  <test thread-count="5" name="FB_Test">
+    <classes>
+      <class name="day1.AnnatationSequence"/>
+       <class name="day1.AssertsInTestNG"/>
+    </classes>
+  </test> <!-- FB_Test -->
+</suite> <!-- FB_Suite -->

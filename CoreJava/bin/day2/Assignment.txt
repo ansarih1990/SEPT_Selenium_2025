@@ -1,0 +1,14 @@
+Create Calculator class
+
+4 functions
+
+1. Add  (Non static)   (n1,n2, sum ---> Local variable)
+2. Sub  (Non static)   (n1,n2, diff ---> Static, class and local )
+3. Multiply (static)   (n1,n2, multi ---> Static and local )
+4. Divide (static)     (n1,n2, div ---> Static, class and local )
+
+
+main
+{
+
+}

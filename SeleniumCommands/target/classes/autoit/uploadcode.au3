@@ -1,0 +1,8 @@
+Sleep(3000)
+Send("D:\TestIntellect\WorkSpace\Sept_2025\SeleniumCommands\Screenshot\Bsparkwebsite.png")
+Sleep(2000)
+Send("{TAB}")
+Sleep(2000)
+Send("{TAB}")
+Sleep(2000)
+Send("{ENTER}")
